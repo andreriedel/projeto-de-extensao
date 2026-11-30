@@ -1,0 +1,6 @@
+estrutura,vertices,arestas,faces,coordenadas,referencias,referencias_cache,bytes_coord,bytes_ref,bytes_total
+face_list,80,210,140,420,0,0,10080,0,10080
+vertex_face_list,80,210,140,80,420,0,1920,3360,5280
+adjacency_list,80,210,140,80,420,0,1920,3360,5280
+winged_edge,80,210,140,80,1900,420,1920,15200,17120
+half_edge,80,210,140,80,2320,420,1920,18560,20480

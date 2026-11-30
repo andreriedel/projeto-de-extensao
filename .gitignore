@@ -1,0 +1,32 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# === Site (Node/Vite) ===
+node_modules/
+website/frontend/dist/
+website/EstruturasDeMalhas.exe
+website/EstruturasDeMalhas-linux
+website/build_executavel/
+
+# === Ambientes virtuais ===
+.venv/
+venv/
+env/
+
+# === Editores / IDE ===
+.vscode/
+.idea/
+*.swp
+
+# === Sistema operacional ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Temporários ===
+*.log
+*.tmp
+scratchpad/

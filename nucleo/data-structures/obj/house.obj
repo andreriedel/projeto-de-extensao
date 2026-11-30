@@ -1,0 +1,29 @@
+# ---- vertices ----
+v 0 0 0   # 1  base frente-esquerda
+v 4 0 0   # 2  base frente-direita
+v 4 4 0   # 3  base fundo-direita
+v 0 4 0   # 4  base fundo-esquerda
+v 0 0 4   # 5  topo da parede, frente-esquerda
+v 4 0 4   # 6  topo da parede, frente-direita
+v 4 4 4   # 7  topo da parede, fundo-direita
+v 0 4 4   # 8  topo da parede, fundo-esquerda
+v 2 0 6   # 9  cumeeira (frente)
+v 2 4 6   # 10 cumeeira (fundo)
+
+# ---- faces ----
+f 1 3 2
+f 1 4 3
+f 1 2 6
+f 1 6 5
+f 5 6 9
+f 2 3 7
+f 2 7 6
+f 3 4 8
+f 3 8 7
+f 7 8 10
+f 1 8 4
+f 1 5 8
+f 5 9 10
+f 5 10 8
+f 6 7 10
+f 6 10 9
